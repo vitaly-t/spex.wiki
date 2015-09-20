@@ -8,9 +8,10 @@ Anything other than a function or a promise. The value is resolved with immediat
 
 #### - Function
 
-The function to be called in order acquire the actual value.
+The function to be called in order to acquire the actual value.
 If the return result is a function or a promise, the resolution attempt will continue accordingly.
-All function calls inherit `this` context and parameters as provided by the original caller.
+
+Function calls on all levels receive the same `this` context and the list of parameters as provided by the original caller.
 
 #### - Promise
 
