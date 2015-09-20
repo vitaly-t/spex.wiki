@@ -11,7 +11,7 @@ Anything other than a function or a promise. The value is resolved with immediat
 The function to be called in order to acquire the actual value.
 If the return result is again a function or a promise, the resolution attempt will continue accordingly.
 
-Function calls on all levels receive the same `this` context and the list of parameters as provided by the original caller.
+Nested functions on all levels receive the same `this` context and the list of parameters as provided by the original caller.
 
 #### - Promise
 
