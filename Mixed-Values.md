@@ -9,11 +9,11 @@ Anything other than a function or a promise. The value is resolved with immediat
 #### - Function
 
 The function to be called in order to acquire the actual value.
-If the return result is a function or a promise, the resolution attempt will continue accordingly.
+If the return result is again a function or a promise, the resolution attempt will continue accordingly.
 
 Function calls on all levels receive the same `this` context and the list of parameters as provided by the original caller.
 
 #### - Promise
 
 The object is to resolve with the data that represents the actual value.
-If the return result is a function or a promise, the resolution attempt will continue accordingly.
+If the return result is again a function or a promise, the resolution attempt will continue accordingly.
