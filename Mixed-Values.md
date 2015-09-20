@@ -17,3 +17,5 @@ Nested functions on all levels receive the same `this` context and the list of p
 
 The object is to resolve with the data that represents the actual value.
 If the return result is again a function or a promise, the resolution attempt will continue accordingly.
+
+A rejected promise terminates the resolution chain immediately, providing the reason to the original caller.
