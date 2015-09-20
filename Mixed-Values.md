@@ -1,6 +1,6 @@
 #Mixed Values
 
-A mixed/pseudo value can be one of the following:
+A mixed / pseudo value can be one of the following:
 
 #### - Actual Value
 
