@@ -1,6 +1,6 @@
 #Mixed Values
 
-A mixed / pseudo value can be one of the following:
+A mixed / pseudo value is to be resolved either into an actual value or an error, if the resolution fails.
 
 #### - Actual Value
 
