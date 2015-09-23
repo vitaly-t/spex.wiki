@@ -8,8 +8,7 @@ Anything other than a function or a promise. The value is resolved with immediat
 
 #### 2. Function
 
-To be called in order to acquire the actual value.
-If the return result is again a function or a promise, the resolution attempt will continue.
+To be called in order to acquire the actual value. If it returns again a function or a promise, the resolution attempt will continue.
 
 If the function throws an error, the resolution chain terminates, with the error reported to the original caller.
 
