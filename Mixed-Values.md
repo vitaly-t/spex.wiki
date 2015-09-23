@@ -18,5 +18,5 @@ Functions on all levels receive the same `this` context and the list of paramete
 
 To resolve with the data that represents the actual value. If it resolves again with a promise or a function, the resolution attempt will continue.
 
-A rejected promise becomes a rejected value, with the same reason.
+A rejected promise becomes a rejected value, with the same reason provided.
 
