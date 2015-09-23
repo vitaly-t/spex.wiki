@@ -1,7 +1,7 @@
 #Mixed Values
 
 A mixed / pseudo value is one of the three types listed below, and it is to be resolved into:
-* the actual value, if successful
+* an actual value, if successful
 * an error, if the resolution failed
 
 #### - Actual Value
