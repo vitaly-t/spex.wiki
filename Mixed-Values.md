@@ -21,4 +21,4 @@ Functions on all levels receive the same `this` context and the list of paramete
 
 To resolve with the data that represents the actual value. If the resolved data is again a function or a promise, the resolution attempt will continue.
 
-A rejected promise terminates the resolution chain immediately, reporting the reason to the original caller.
+A rejected promise terminates the resolution chain, reporting the reason to the original caller.
