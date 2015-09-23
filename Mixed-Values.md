@@ -4,11 +4,11 @@ A mixed / pseudo value is one of the three types listed below, and it is to be r
 * an actual value, if successful
 * an error, if the resolution fails
 
-#### - Actual Value
+#### 1. Actual Value
 
 Anything other than a function or a promise. The value is resolved with immediately.
 
-#### - Function
+#### 2. Function
 
 To be called in order to acquire the actual value.
 If the return result is again a function or a promise, the resolution attempt will continue.
@@ -17,7 +17,7 @@ If the function throws an error, the resolution chain terminates, with the error
 
 Functions on all levels receive the same `this` context and the list of parameters as provided by the original caller.
 
-#### - Promise
+#### 3. Promise
 
 To resolve with the data that represents the actual value. If the resolved data is again a function or a promise, the resolution attempt will continue.
 
