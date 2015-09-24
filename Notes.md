@@ -1,6 +1,6 @@
 Just some random notes to revisit, to avoid polluting the code with them.
 
-Idea for a promise adapter support for non-standard promises, like AngularJS Q:
+Idea for a promise adapter support for non-standard promises, like AngularJS $q:
 
 ```javascript
 main.PromiseAdapter = function (create, resolve, reject) {
