@@ -8,9 +8,9 @@ Anything other than a function or a promise. The value is resolved with immediat
 
 #### 2. Function
 
-To be called in order to acquire the actual value. If it returns again a function or a promise, the resolution attempt will continue.
+Expected to return the actual value. If it returns again a function or a promise, the resolution attempt will continue.
 
-If the function throws an error, the chain rejects with that error.
+If the function throws an error, the value is rejected with that error.
 
 Functions on all levels receive the same `this` context and the list of parameters as provided by the original caller.
 
