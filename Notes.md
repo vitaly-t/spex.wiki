@@ -18,3 +18,6 @@ var adapter = new PromiseAdapter(function (cb) {
     return $q.reject(reason);
 });
 ```
+## Automatic Deployment for UI
+Add automatic deployment for UI, with the help of [Browserify](https://github.com/substack/node-browserify).
+
