@@ -1,9 +1,5 @@
 Just some random notes to revisit, to avoid polluting the code with them.
 
-## Sequence Termination
-
-Remove use of `undefined` as the signal for terminating sequences. Use reject/error only!
-
 ## Promise Adapters
 Idea for a promise adapter support for non-standard promises, like AngularJS $q:
 
