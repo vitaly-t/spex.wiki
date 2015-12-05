@@ -14,6 +14,8 @@ If the function throws an error, the value is rejected with that error.
 
 Functions on all levels receive the same `this` context and the list of parameters as provided by the original caller.
 
+ES6 generators are treated the same as promises.
+
 #### 3. Promise
 
 To resolve with the data that represents the actual value. If it resolves again with a promise or a function, the resolution attempt will continue.
