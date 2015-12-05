@@ -6,7 +6,7 @@ A mixed / pseudo value is one of the three types listed below, to be resolved in
 
 Anything other than a function or a promise. The value is resolved with immediately.
 
-#### 2. Function / Generator
+#### 2. Function
 
 Expected to return the actual value. If it returns again a function or a promise, the resolution attempt will continue.
 
@@ -14,7 +14,7 @@ If the function throws an error, the value is rejected with that error.
 
 Functions on all levels receive the same `this` context and the list of parameters as provided by the original caller.
 
-ES6 generators are treated the same as promises.
+If the function is a generator, it is treated the same as a promise.
 
 #### 3. Promise
 
