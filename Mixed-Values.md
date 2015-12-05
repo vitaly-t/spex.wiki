@@ -6,7 +6,7 @@ A mixed / pseudo value is one of the three types listed below, to be resolved in
 
 Anything other than a function or a promise. The value is resolved with immediately.
 
-#### 2. Function
+#### 2. Function / Generator
 
 Expected to return the actual value. If it returns again a function or a promise, the resolution attempt will continue.
 
