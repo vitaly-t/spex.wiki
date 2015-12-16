@@ -14,7 +14,7 @@ If the function throws an error, the value is rejected with that error.
 
 Functions on all levels receive the same `this` context and the list of parameters as provided by the original caller.
 
-If the function is a generator, it is treated the same as a promise.
+If the function is an ES6 generator, it is converted into a promise and then processed accordingly.
 
 #### 3. Promise
 
