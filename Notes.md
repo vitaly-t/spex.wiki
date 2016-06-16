@@ -11,4 +11,5 @@ Consider adding a custom error type for every method:
 * `PageError`
 * `StreamError`
 
-This would be a major break in compatibility though.
+This would be a major break in compatibility though. But I could add very nice console formatting.
+
